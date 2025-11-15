@@ -46,10 +46,10 @@
   "devDependencies": {
     "@types/node": "^14.10.3",
     "@types/ping": "^0.4.4",
-    "@typescript-eslint/eslint-plugin": "^4.1.1",
-    "@typescript-eslint/parser": "^4.1.1",
+    "@typescript-eslint/eslint-plugin": "^8.46.4",
+    "@typescript-eslint/parser": "^8.46.4",
     "esbuild": "^0.25.8",
-    "eslint": "^7.9.0",
+    "eslint": "^9.39.1",
     "homebridge": "^1.2.2",
     "rimraf": "^3.0.2",
     "ts-node": "^9.0.0",
